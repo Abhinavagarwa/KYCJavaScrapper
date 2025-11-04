@@ -114,9 +114,9 @@ public class Scraper {
 
         // ======= 3. Save to JSON file =======
         Gson gson = new GsonBuilder().setPrettyPrinting().create();
-        try (FileWriter writer = new FileWriter("output/alaska_senators_transformed.json")) {
+        try (FileWriter writer = new FileWriter("output/alaska_senators_output.json")) {
             gson.toJson(allSenators, writer);
-            System.out.println("\n✅ Data saved to output/alaska_senators_transformed.json");
+            System.out.println("\n✅ Data saved to output/alaska_senators_output.json");
         } catch (Exception e) {
             e.printStackTrace();
         }
