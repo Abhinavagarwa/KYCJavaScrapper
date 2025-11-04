@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Jesse Bjorkman",
+    "title": "Senator",
+    "party": "Republican",
+    "type": "District D",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dbjk",
+    "otherinfo": "Email: Senator.Jesse.Bjorkman@akleg.gov, Phone: 907-465-2828, Address: State Capitol Room 427\nJuneau, AK 99801\nPhone: 907-465-2828\n\nInterim Contact\n145 Main Street Loop\nKenai, AK 99611\nPhone: 907-283-7996, Image: https://akleg.gov/images/legislators/rounded/BJK.png"
+  },
+  {
+    "name": "Matt Claman",
+    "title": "Senator",
+    "party": "Democrat",
+    "type": "District H",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dcla",
+    "otherinfo": "Email: Senator.Matt.Claman@akleg.gov, Phone: 907-465-4919, Address: State Capitol Room 429\nJuneau, AK 99801\nPhone: 907-465-4919\n\nInterim Contact\n1500 W Benson Blvd\nAnchorage, AK 99503\nPhone: 907-269-0130, Image: https://akleg.gov/images/legislators/rounded/CLA.png"
+  },
+  {
+    "name": "Mike Cronk",
+    "title": "Senator",
+    "party": "Republican",
+    "type": "District R",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dcrn",
+    "otherinfo": "Email: Senator.Mike.Cronk@akleg.gov, Phone: 907-465-4527, Address: State Capitol Room 419\nJuneau, AK 99801\nPhone: 907-465-4527\n\nInterim Contact\nFairbanks Office:\n1292 Sadler Way, Suite 310\nFairbanks, AK 99701\nPhone: 907-456-8161\n\nTok Office:\nPO Box 658\nTok, AK 99780\nPhone: 907-465-4527, Image: https://akleg.gov/images/legislators/rounded/CRN.png"
+  },
+  {
+    "name": "Forrest Dunbar",
+    "title": "Senator",
+    "party": "Democrat",
+    "type": "District J",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003ddnb",
+    "otherinfo": "Email: Senator.Forrest.Dunbar@akleg.gov, Phone: 907-465-6944, Address: State Capitol Room 125\nJuneau, AK 99801\nPhone: 907-465-6944\n\nInterim Contact\n1500 W Benson Blvd\nAnchorage, AK 99503\nPhone: 907-269-0246, Image: https://akleg.gov/images/legislators/rounded/DNB.png"
+  },
+  {
+    "name": "Cathy Giessel",
+    "title": "Senator",
+    "party": "Republican",
+    "type": "District E",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dgie",
+    "otherinfo": "Email: Senator.Cathy.Giessel@akleg.gov, Phone: 907-465-4843, Address: State Capitol Room 121\nJuneau, AK 99801\nPhone: 907-465-4843\n\nInterim Contact\n1500 W. Benson Blvd.\nAnchorage, AK 99503\nPhone: 907-269-0181, Image: https://akleg.gov/images/legislators/rounded/GIE.png"
+  },
+  {
+    "name": "Elvi Gray-Jackson",
+    "title": "Senator",
+    "party": "Democrat",
+    "type": "District G",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dgra",
+    "otherinfo": "Email: Senator.Elvi.Gray-Jackson@akleg.gov, Phone: 907-465-4930, Address: State Capitol Room 30\nJuneau, AK 99801\nPhone: 907-465-4930\n\nInterim Contact\n1500 W Benson Blvd\nAnchorage, AK 99503\nPhone: 907-269-0174, Image: https://akleg.gov/images/legislators/rounded/GRA.png"
+  },
+  {
+    "name": "Lyman Hoffman",
+    "title": "Senator",
+    "party": "Democrat",
+    "type": "District S",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dhof",
+    "otherinfo": "Email: Senator.Lyman.Hoffman@akleg.gov, Phone: 907-465-4453, Address: State Capitol Room 518\nJuneau, AK 99801\nPhone: 907-465-4453\n\nInterim Contact\nPO Box 886\nBethel, AK 99559\nPhone: 907-465-4453\nFax: 907-465-4523, Image: https://akleg.gov/images/legislators/rounded/HOF.png"
+  },
+  {
+    "name": "Shelley Hughes",
+    "title": "Senator",
+    "party": "Republican",
+    "type": "District M",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dhus",
+    "otherinfo": "Email: Senator.Shelley.Hughes@akleg.gov, Phone: 907-465-3743, Address: State Capitol Room 11\nJuneau, AK 99801\nPhone: 907-465-3743\n\nInterim Contact\n600 E Railroad Ave\nWasilla, AK 99654\nPhone: 907-376-3725, Image: https://akleg.gov/images/legislators/rounded/HUS.png"
+  },
+  {
+    "name": "James Kaufman",
+    "title": "Senator",
+    "party": "Republican",
+    "type": "District F",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dkau",
+    "otherinfo": "Email: Senator.James.Kaufman@akleg.gov, Phone: 907-465-4949, Address: State Capitol Room 510\nJuneau, AK 99801\nPhone: 907-465-4949\n\nInterim Contact\n1500 W Benson Blvd\nAnchorage, AK 99503\nPhone: 907-269-0244, Image: https://akleg.gov/images/legislators/rounded/KAU.png"
+  },
+  {
+    "name": "Scott Kawasaki",
+    "title": "Senator",
+    "party": "Democrat",
+    "type": "District P",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dkaw",
+    "otherinfo": "Email: Senator.Scott.Kawasaki@akleg.gov, Phone: 907-465-3466, Address: State Capitol Room 119\nJuneau, AK 99801\nPhone: 907-465-3466\n\nInterim Contact\n1292 Sadler Way Ste 308\nFairbanks, AK 99701\nPhone: 907-456-7423\nFax: 907-456-3346, Image: https://akleg.gov/images/legislators/rounded/KAW.png"
+  },
+  {
+    "name": "Jesse Kiehl",
+    "title": "Senator",
+    "party": "Democrat",
+    "type": "District B",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dkie",
+    "otherinfo": "Email: Senator.Jesse.Kiehl@akleg.gov, Phone: 907-465-4947, Address: State Capitol Room 514\nJuneau, AK 99801\nPhone: 907-465-4947\nFax: 907-465-2108\n\nInterim Contact\nState Capitol Room 514\nJuneau, AK 99801\nPhone: 907-465-4947\nFax: 907-465-2108, Image: https://akleg.gov/images/legislators/rounded/KIE.png"
+  },
+  {
+    "name": "Kelly Merrick",
+    "title": "Senator",
+    "party": "Republican",
+    "type": "District L",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dmrr",
+    "otherinfo": "Email: Senator.Kelly.Merrick@akleg.gov, Phone: 907-465-3777, Address: State Capitol Room 504\nJuneau, AK 99801\nPhone: 907-465-3777\n\nInterim Contact\n1500 W Benson Blvd\nAnchorage, AK 99503\nPhone: 907-269-3630, Image: https://akleg.gov/images/legislators/rounded/MRR.png"
+  },
+  {
+    "name": "Robert Myers",
+    "title": "Senator",
+    "party": "Republican",
+    "type": "District Q",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dmye",
+    "otherinfo": "Email: Senator.Robert.Myers@akleg.gov, Phone: 907-465-3719, Address: State Capitol Room 7\nJuneau, AK 99801\nPhone: 907-465-3719\nFax: 907-465-3258\n\nInterim Contact\n1292 Sadler Way Ste 308\nFairbanks, AK 99701\nPhone: 907-451-2157, Image: https://akleg.gov/images/legislators/rounded/MYE.png"
+  },
+  {
+    "name": "Donny Olson",
+    "title": "Senator",
+    "party": "Democrat",
+    "type": "District T",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dols",
+    "otherinfo": "Email: Senator.Donald.Olson@akleg.gov, Phone: 907-465-3707, Address: State Capitol Room 508\nJuneau, AK 99801\nPhone: 907-465-3707\nFax: 907-465-4821\n\nInterim Contact\nPO Box 1630\nNome, AK 99762\nPhone: 907-269-0254\nFax: 907-269-2031, Image: https://akleg.gov/images/legislators/rounded/OLS.png"
+  },
+  {
+    "name": "Mike Shower",
+    "title": "Senator",
+    "party": "Republican",
+    "type": "District O",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dsho",
+    "otherinfo": "Email: Senator.Mike.Shower@akleg.gov, Phone: 907-465-6600, Address: State Capitol Room 9\nJuneau, AK 99801\nPhone: 907-465-6600\n\nInterim Contact\n600 E Railroad Ave\nWasilla, AK 99654\nPhone: 907-376-3370, Image: https://akleg.gov/images/legislators/rounded/SHO.png"
+  },
+  {
+    "name": "Bert Stedman",
+    "title": "Senator",
+    "party": "Republican",
+    "type": "District A",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dsmn",
+    "otherinfo": "Email: Senator.Bert.Stedman@akleg.gov, Phone: 907-465-3873, Address: State Capitol Room 516\nJuneau, AK 99801\nPhone: 907-465-3873\n\nInterim Contact\n1900 First Ave Ste 310\nKetchikan, AK 99901\nPhone: 907-225-8088\nFax: 907-225-0713, Image: https://akleg.gov/images/legislators/rounded/SMN.png"
+  },
+  {
+    "name": "Gary Stevens",
+    "title": "Senator",
+    "party": "Republican",
+    "type": "District C",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dstg",
+    "otherinfo": "Email: Senator.Gary.Stevens@akleg.gov, Phone: 907-465-4925, Address: State Capitol Room 111\nJuneau, AK 99801\nPhone: 907-465-4925\n\nInterim Contact\n305 Center Ave Ste 1\nKodiak, AK 99615\nPhone: 907-486-4925\nFax: 907-486-5264, Image: https://akleg.gov/images/legislators/rounded/STG.png"
+  },
+  {
+    "name": "Loki Tobin",
+    "title": "Senator",
+    "party": "Democrat",
+    "type": "District I",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dtob",
+    "otherinfo": "Email: Senator.Loki.Tobin@akleg.gov, Phone: 907-465-3704, Address: State Capitol Room 115\nJuneau, AK 99801\nPhone: 907-465-3704\n\nInterim Contact\n1500 W Benson Blvd\nAnchorage, AK 99503\nPhone: 907-269-0169, Image: https://akleg.gov/images/legislators/rounded/TOB.png"
+  },
+  {
+    "name": "Bill Wielechowski",
+    "title": "Senator",
+    "party": "Democrat",
+    "type": "District K",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dwie",
+    "otherinfo": "Email: Senator.Bill.Wielechowski@akleg.gov, Phone: 907-465-2435, Address: State Capitol Room 103\nJuneau, AK 99801\nPhone: 907-465-2435\nFax: 907-465-6615\n\nInterim Contact\n1500 W Benson Blvd\nAnchorage, AK 99503\nPhone: 907-269-0120\nFax: 907-269-0122, Image: https://akleg.gov/images/legislators/rounded/WIE.png"
+  },
+  {
+    "name": "Robert Yundt",
+    "title": "Senator",
+    "party": "Republican",
+    "type": "District N",
+    "country": "USA",
+    "url": "http://www.akleg.gov/basis/Member/Detail/34?code\u003dyun",
+    "otherinfo": "Email: Senator.Robert.Yundt@akleg.gov, Phone: 907-465-3878, Address: State Capitol Room 417\nJuneau, AK 99801\nPhone: 907-465-3878\n\nInterim Contact\n600 E Railroad Ave\nWasilla, AK 99654\nPhone: 907-376-4866, Image: https://akleg.gov/images/legislators/rounded/YUN.png"
+  }
+]
